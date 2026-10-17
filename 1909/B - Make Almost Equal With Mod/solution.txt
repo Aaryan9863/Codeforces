@@ -1,0 +1,12 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    arr=list(map(int,input().split()))
+    p=2
+    while True:
+        remainders=set(x%p for x in arr)
+        if len(remainders)==2:
+            print(p)
+            break
+        p*=2
+        
