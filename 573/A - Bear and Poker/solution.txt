@@ -1,0 +1,15 @@
+def f(x):
+    while x%2==0:
+        x//=2
+    while x%3==0:
+        x//=3
+    return x
+n=int(input())
+arr=list(map(int,input().split()))
+a=[]
+for i in arr:
+    a.append(f(i))
+if len(set(a))==1:
+    print("Yes")
+else:
+    print("No")
