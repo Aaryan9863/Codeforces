@@ -1,0 +1,11 @@
+t=int(input())
+for _ in range(t):
+    n, m = map(int,input().split())
+    a = list(map(int,input().split()))
+    b = list(map(int,input().split()))
+    bea_capacity=a[0]+n-1
+    ver_capacity=b[0]+m-1
+    if bea_capacity>=ver_capacity:
+        print(1)
+    else:
+        print(2)
