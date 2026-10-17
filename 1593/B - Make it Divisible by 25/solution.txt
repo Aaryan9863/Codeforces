@@ -1,0 +1,32 @@
+t=int(input())
+for _ in range(t):
+    s=input()
+    size=len(s)
+    ans=100
+    idx5=1000
+    idx0=[]
+    idx2,idx7,idx50=1000,1000,1000
+    if int(s)%25==0:
+        print(0)
+        continue
+    for i in range(size-1,-1,-1):
+        if s[i]=='5' and idx5==1000:
+            idx5=i
+        if s[i]=='0' and len(idx0)<=2:
+            idx0.append(i)
+    for i in range(size-1,-1,-1):
+        if s[i]=='2' and idx2==1000 and i<idx5 and idx5!=1000:
+            idx2=i
+        if s[i]=='7' and idx7==1000 and i<idx5 and idx5!=1000:
+            idx7=i
+        if s[i]=='5' and idx50==1000 and len(idx0)>0 and i<idx0[0]:
+            idx50=i
+    if len(idx0) >= 2:
+        ans=min(ans,size-idx0[1]-2)
+    if idx2!=1000:
+        ans=min(ans,size-idx2-2)
+    if idx7!=1000:
+        ans=min(ans,size-idx7-2)
+    if idx50!=1000:
+        ans=min(ans,size-idx50-2)
+    print(ans)
