@@ -1,0 +1,23 @@
+def find_prime_factors(n):
+    factors = set()
+    while n % 2 == 0:
+        factors.add(2)
+        n //= 2
+    factor = 3
+    while factor * factor <= n:
+        while n % factor == 0:
+            factors.add(factor)
+            n //= factor
+        factor += 2
+    if n > 2:
+        factors.add(n)
+    return factors
+mod=1000000007
+test=int(input())
+for _ in range(test):
+    n=int(input())
+    arr=find_prime_factors(n)
+    ans=1
+    for i in arr:
+        ans=(ans*(i%mod))%mod
+    print(ans)
