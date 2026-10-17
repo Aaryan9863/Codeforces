@@ -1,0 +1,32 @@
+MAXN=200005
+spf=list(range(MAXN))
+primes=[]
+for i in range(2,MAXN):
+    if spf[i]==i:
+        primes.append(i)
+    for p in primes:
+        if i*p>=MAXN:
+            break
+        spf[i*p]=p
+        if i%p==0:
+            break
+t=int(input())
+for _ in range(t):
+    n,k=map(int,input().split())
+    arr=list(map(int,input().split()))
+    dp=[0]*(n+1)
+    for i in range(k+1,n+1):
+        best=float('inf')
+        curr=i
+        while curr>1:
+            p=spf[curr]
+            val=1+p*dp[i//p]
+            if val<best:
+                best=val
+            while curr%p==0:
+                curr//=p
+        dp[i]=best
+    ans=0
+    for i in arr:
+        ans+=dp[i]
+    print(ans)
