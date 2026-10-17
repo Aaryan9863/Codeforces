@@ -1,0 +1,11 @@
+n=int(input())
+arr=list(map(int,input().split()))
+s=sum(arr)
+even=0
+for i in arr:
+    if i%2==0:
+        even+=1
+if s%2==0:
+    print(even)
+else:
+    print(n-even)
