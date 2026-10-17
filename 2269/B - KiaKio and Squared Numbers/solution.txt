@@ -1,0 +1,20 @@
+def solve(n):
+    for _ in range(20):
+        temp=0
+        while n>0:
+            temp+=(n%10)**2
+            n//=10
+        n=temp
+    return n
+t=int(input())
+for _ in range(t):
+    hm={}
+    ans=0
+    n=int(input())
+    arr=list(map(int,input().split()))
+    for i in arr:
+        val=solve(i)
+        hm[val]=hm.get(val,0)+1
+    for i in hm:
+        ans+=(hm[i]*(hm[i]-1))//2
+    print(ans)
