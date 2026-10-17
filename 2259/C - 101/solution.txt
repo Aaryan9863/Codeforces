@@ -1,0 +1,43 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    arr=list(map(int,input().split()))
+    arr1=[] 
+    arr2=[]  
+    for i in range(n):
+        if arr[i]==1:
+            arr1.append(i)
+        elif arr[i]==-1:
+            arr2.append(i)
+    if not arr1:
+        ans=[0]*n
+        if len(arr2)>=1:
+            ans[arr2[0]]=1
+            ans[arr2[-1]]=1
+        print(*ans)
+        continue
+    ans=[0 if x==-1 else x for x in arr]
+    if len(arr1)==1:
+        best_pos=-1
+        best_dist=0
+        for idx in arr2:
+            d=abs(idx-arr1[0])+1
+            if d > best_dist:
+                best_dist=d
+                best_pos=idx
+        if best_pos!=-1:
+            ans[best_pos]=1
+        print(*ans)
+        continue
+    max_len=0
+    for i in range(len(arr1)-1):
+        seg_len=arr1[i+1]-arr1[i]+1
+        if seg_len>max_len:
+            max_len=seg_len
+    left_negs=[i for i in arr2 if i<arr1[0]]
+    right_negs=[i for i in arr2 if i>arr1[-1]]
+    if left_negs and (arr1[0]-left_negs[0]+1)>max_len:
+        ans[left_negs[0]]=1
+    if right_negs and (right_negs[-1]-arr1[-1]+1)>max_len:
+        ans[right_negs[-1]]=1
+    print(*ans)
