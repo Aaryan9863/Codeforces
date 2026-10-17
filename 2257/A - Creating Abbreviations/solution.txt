@@ -1,0 +1,12 @@
+t=int(input())
+for _ in range(t):
+    s=set()
+    ans="YES"
+    n,m=map(int,input().split())
+    for i in range(n):
+        s.add(input()[0].lower())
+    for i in range(m):
+        ab=set(input().lower())
+        if ab-s!=set():
+            ans="NO"
+    print(ans)
