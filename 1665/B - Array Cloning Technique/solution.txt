@@ -1,0 +1,22 @@
+import sys
+from collections import Counter
+input = sys.stdin.readline
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    arr=input().split()
+    hm = Counter(arr)
+    max_freq=max(hm.values())
+    if max_freq==n:
+        print(0)
+    elif max_freq>n//2:
+        print(1+n-max_freq)
+    else:
+        ans=0
+        needed=n-max_freq
+        curr=max_freq
+        while needed>curr:
+            ans+=curr+1
+            needed=needed-curr
+            curr*=2
+        print(ans+needed+1)
