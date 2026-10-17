@@ -1,0 +1,8 @@
+import math
+t=int(input())
+for _ in range(t):
+    n,x,y=map(int,input().split())
+    overlap=n // ((x * y) // math.gcd(x, y))
+    pos=n//x- overlap
+    neg=n//y- overlap
+    print((n*(n+1))//2 - ((n-pos)*(n-pos+1))//2 - (neg*(neg+1))//2)
