@@ -1,0 +1,32 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    s=input().strip()
+    c0=s.count('0')
+    c1=s.count('1')
+    m=1
+    for i in range(1,n):
+        if s[i]!=s[i-1]:
+            m+=1
+    max_k=-1 
+    for start in ('0','1'):
+        if start==s[0]:
+            limit=m 
+        else:
+            limit=m-1
+        for k in range(limit,0,-1):
+            if start=='0':
+                k0=(k+1)//2
+                k1=k//2
+            else:
+                k0=k//2
+                k1=(k+1)//2
+            d0=c0-k0 
+            d1=c1-k1 
+            if abs(d0-d1)<=1:
+                max_k=max(max_k,k)
+                break
+    if max_k==-1:
+        print(-1)
+    else:
+        print(n-max_k)
