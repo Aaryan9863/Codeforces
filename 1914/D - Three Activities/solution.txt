@@ -1,0 +1,19 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    c1=list(map(int,input().split()))
+    c2=list(map(int,input().split()))
+    c3=list(map(int,input().split()))
+    dp=[[float('-inf')]*8 for _ in range(n+1)]
+    dp[0][0]=0
+    for i in range(n):
+        for mask in range(8):
+            if dp[i][mask]!=float('-inf'):
+                dp[i+1][mask]=max(dp[i+1][mask],dp[i][mask])
+                if not (mask&1):
+                    dp[i+1][mask|1]=max(dp[i+1][mask|1],dp[i][mask]+c1[i])
+                if not (mask&2):
+                    dp[i+1][mask|2]=max(dp[i+1][mask|2],dp[i][mask]+c2[i])
+                if not (mask&4):
+                    dp[i+1][mask|4]=max(dp[i+1][mask|4],dp[i][mask]+c3[i])
+    print(dp[n][7])
