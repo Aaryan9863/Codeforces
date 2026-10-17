@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 43 | 15 |
+| 58 | 15 |
 
 ---
 
@@ -14,19 +14,19 @@
 
 - [Uncategorized](#uncategorized) (1)
 - [bitmasks](#bitmasks) (1)
-- [brute force](#brute-force) (6)
-- [constructive algorithms](#constructive-algorithms) (4)
+- [brute force](#brute-force) (10)
+- [constructive algorithms](#constructive-algorithms) (7)
 - [data structures](#data-structures) (1)
 - [dfs and similar](#dfs-and-similar) (1)
-- [dp](#dp) (3)
-- [games](#games) (1)
-- [greedy](#greedy) (14)
-- [implementation](#implementation) (20)
-- [math](#math) (16)
-- [number theory](#number-theory) (2)
-- [sortings](#sortings) (7)
-- [strings](#strings) (9)
-- [two pointers](#two-pointers) (1)
+- [dp](#dp) (4)
+- [games](#games) (2)
+- [greedy](#greedy) (21)
+- [implementation](#implementation) (26)
+- [math](#math) (19)
+- [number theory](#number-theory) (4)
+- [sortings](#sortings) (8)
+- [strings](#strings) (12)
+- [two pointers](#two-pointers) (2)
 
 ---
 
@@ -48,19 +48,26 @@
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.py) |
+| 300A | [Array](https://codeforces.com/contest/300/problem/A) | 1100 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/300/A%20-%20Array/solution.txt) |
 | 2200B | [Deletion Sort](https://codeforces.com/contest/2200/problem/B) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2200/B%20-%20Deletion%20Sort/solution.py) |
 | 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.py) |
 | 2250A | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2250/A%20-%20Threshold%20Movement/solution.py) |
 | 2257A | [Creating Abbreviations](https://codeforces.com/contest/2257/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2257/A%20-%20Creating%20Abbreviations/solution.txt) |
+| 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.txt) |
+| 2266E | [Prime Destruction](https://codeforces.com/contest/2266/problem/E) | 1400 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/E%20-%20Prime%20Destruction/solution.txt) |
+| 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.txt) |
 
 ### constructive algorithms
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 300A | [Array](https://codeforces.com/contest/300/problem/A) | 1100 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/300/A%20-%20Array/solution.txt) |
 | 2191A | [Array Coloring](https://codeforces.com/contest/2191/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2191/A%20-%20Array%20Coloring/solution.py) |
 | 2218C | [The 67th Permutation Problem](https://codeforces.com/contest/2218/problem/C) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2218/C%20-%20The%2067th%20Permutation%20Problem/solution.py) |
 | 2241B | [Good times Good times](https://codeforces.com/contest/2241/problem/B) | 1100 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2241/B%20-%20Good%20times%20Good%20times/solution.py) |
 | 2247A | [Zero Sum](https://codeforces.com/contest/2247/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2247/A%20-%20Zero%20Sum/solution.py) |
+| 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2259/C%20-%20101/solution.txt) |
+| 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.txt) |
 
 ### data structures
 
@@ -81,12 +88,14 @@
 | 2247A | [Zero Sum](https://codeforces.com/contest/2247/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2247/A%20-%20Zero%20Sum/solution.py) |
 | 2248C | [Maximize the Score](https://codeforces.com/contest/2248/problem/C) | 1300 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2248/C%20-%20Maximize%20the%20Score/solution.py) |
 | 2252B | [Always Changing](https://codeforces.com/contest/2252/problem/B) | 1100 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2252/B%20-%20Always%20Changing/solution.txt) |
+| 2266E | [Prime Destruction](https://codeforces.com/contest/2266/problem/E) | 1400 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/E%20-%20Prime%20Destruction/solution.txt) |
 
 ### games
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.py) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
 
 ### greedy
 
@@ -106,18 +115,31 @@
 | 2252B | [Always Changing](https://codeforces.com/contest/2252/problem/B) | 1100 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2252/B%20-%20Always%20Changing/solution.txt) |
 | 2254C1 | [Marenol (easy version)](https://codeforces.com/contest/2254/problem/C1) | 1000 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2254/C1%20-%20Marenol%20(easy%20version)/solution.py) |
 | 2254C2 | [Marenol (hard version)](https://codeforces.com/contest/2254/problem/C2) | 1200 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2254/C2%20-%20Marenol%20(hard%20version)/solution.py) |
+| 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.txt) |
+| 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2259/C%20-%20101/solution.txt) |
+| 2266A | [Good Contest](https://codeforces.com/contest/2266/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/A%20-%20Good%20Contest/solution.txt) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
+| 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | 1000 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.txt) |
+| 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.txt) |
+| 2267C | [GCD Treasury](https://codeforces.com/contest/2267/problem/C) | 1200 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/C%20-%20GCD%20Treasury/solution.txt) |
 
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 41A | [Translation](https://codeforces.com/contest/41/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/41/A%20-%20Translation/solution.py) |
+| 61A | [Ultra-Fast Mathematician](https://codeforces.com/contest/61/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/61/A%20-%20Ultra-Fast%20Mathematician/solution.txt) |
 | 96A | [Football](https://codeforces.com/contest/96/problem/A) | 900 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/96/A%20-%20Football/solution.py) |
+| 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
+| 129A | [Cookies](https://codeforces.com/contest/129/problem/A) | 900 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/129/A%20-%20Cookies/solution.txt) |
+| 133A | [HQ9+](https://codeforces.com/contest/133/problem/A) | 900 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/133/A%20-%20HQ9%2B/solution.txt) |
 | 144A | [Arrival of the General](https://codeforces.com/contest/144/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/144/A%20-%20Arrival%20of%20the%20General/solution.txt) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.py) |
 | 263A | [Beautiful Matrix](https://codeforces.com/contest/263/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/263/A%20-%20Beautiful%20Matrix/solution.txt) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.py) |
 | 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.py) |
+| 300A | [Array](https://codeforces.com/contest/300/problem/A) | 1100 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/300/A%20-%20Array/solution.txt) |
+| 334A | [Candy Bags](https://codeforces.com/contest/334/problem/A) | 1000 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/334/A%20-%20Candy%20Bags/solution.txt) |
 | 507A | [Amr and Music](https://codeforces.com/contest/507/problem/A) | 1000 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/507/A%20-%20Amr%20and%20Music/solution.cpp) |
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.cpp) |
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.py) |
@@ -152,6 +174,9 @@
 | 2256A | [Three Numbers on the Blackboard](https://codeforces.com/contest/2256/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2256/A%20-%20Three%20Numbers%20on%20the%20Blackboard/solution.txt) |
 | 2256B | [Domino Tiles](https://codeforces.com/contest/2256/problem/B) | 1000 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2256/B%20-%20Domino%20Tiles/solution.txt) |
 | 2257B | [Gigantomachy](https://codeforces.com/contest/2257/problem/B) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2257/B%20-%20Gigantomachy/solution.txt) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
+| 2266E | [Prime Destruction](https://codeforces.com/contest/2266/problem/E) | 1400 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/E%20-%20Prime%20Destruction/solution.txt) |
+| 2267C | [GCD Treasury](https://codeforces.com/contest/2267/problem/C) | 1200 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/C%20-%20GCD%20Treasury/solution.txt) |
 
 ### number theory
 
@@ -159,6 +184,8 @@
 |---|---------|------------|----------|
 | 2241A | [Divide and Conquer](https://codeforces.com/contest/2241/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2241/A%20-%20Divide%20and%20Conquer/solution.py) |
 | 2247A | [Zero Sum](https://codeforces.com/contest/2247/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2247/A%20-%20Zero%20Sum/solution.py) |
+| 2266E | [Prime Destruction](https://codeforces.com/contest/2266/problem/E) | 1400 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/E%20-%20Prime%20Destruction/solution.txt) |
+| 2267C | [GCD Treasury](https://codeforces.com/contest/2267/problem/C) | 1200 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/C%20-%20GCD%20Treasury/solution.txt) |
 
 ### sortings
 
@@ -171,6 +198,7 @@
 | 2254A | [Riptide](https://codeforces.com/contest/2254/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2254/A%20-%20Riptide/solution.py) |
 | 2254C2 | [Marenol (hard version)](https://codeforces.com/contest/2254/problem/C2) | 1200 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2254/C2%20-%20Marenol%20(hard%20version)/solution.py) |
 | 2256A | [Three Numbers on the Blackboard](https://codeforces.com/contest/2256/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2256/A%20-%20Three%20Numbers%20on%20the%20Blackboard/solution.txt) |
+| 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.txt) |
 
 ### strings
 
@@ -179,18 +207,22 @@
 | 41A | [Translation](https://codeforces.com/contest/41/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/41/A%20-%20Translation/solution.py) |
 | 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.py) |
 | 96A | [Football](https://codeforces.com/contest/96/problem/A) | 900 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/96/A%20-%20Football/solution.py) |
+| 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.py) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.py) |
 | 2242A | [Bigrams](https://codeforces.com/contest/2242/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2242/A%20-%20Bigrams/solution.py) |
 | 2252B | [Always Changing](https://codeforces.com/contest/2252/problem/B) | 1100 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2252/B%20-%20Always%20Changing/solution.txt) |
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2254/B%20-%20Evanescent/solution.py) |
 | 2257A | [Creating Abbreviations](https://codeforces.com/contest/2257/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2257/A%20-%20Creating%20Abbreviations/solution.txt) |
+| 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | 1000 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.txt) |
+| 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.txt) |
 
 ### two pointers
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2254/B%20-%20Evanescent/solution.py) |
+| 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.txt) |
 
 ---
 
