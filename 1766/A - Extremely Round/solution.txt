@@ -1,0 +1,8 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    s_n=str(n)
+    length=len(s_n)
+    first_digit=int(s_n[0])
+    ans=(length-1)*9+first_digit
+    print(ans)
