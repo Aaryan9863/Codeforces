@@ -1,0 +1,15 @@
+n=int(input())
+arr=list(map(int, input().split()))
+mx,mn=0,101
+mxi,mni=0,0
+for i in range(n):
+    if arr[i]>mx:
+        mx=arr[i]
+        mxi=i
+    if arr[i]<=mn:
+        mn=arr[i]
+        mni=i
+ans=mxi+(n-1-mni)
+if mxi>mni:
+    ans-=1
+print(ans)
