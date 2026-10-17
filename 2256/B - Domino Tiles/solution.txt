@@ -1,0 +1,28 @@
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    s = input()
+    e1=1
+    e2=1
+    o1=1
+    o2=1
+    for i in range(n):
+        if (i//2)%2==0:
+            exp1='0'
+            exp2='1'
+        else:
+            exp1='1'
+            exp2='0'
+        if s[i]!='?':
+            if i%2==0:
+                if s[i]!=exp1:
+                    e1=0
+                if s[i]!=exp2:
+                    e2=0
+            else:
+                if s[i]!=exp1:
+                    o1=0
+                if s[i]!=exp2:
+                    o2=0
+    ans=(e1+e2)*(o1+o2)
+    print(ans)
