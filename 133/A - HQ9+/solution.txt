@@ -1,0 +1,7 @@
+s1=input()
+ans="NO"
+for i in s1:
+    if i=="H" or i=="Q" or i=="9":
+        ans="YES"
+        break
+print(ans)
