@@ -1,0 +1,17 @@
+n=int(input())
+arr=list(map(int, input().split()))
+even=0
+odd=0
+idxeven=-1
+idxodd=-1
+for i in range(n):
+    if arr[i]%2==0:
+        idxeven=i+1
+        even+=1
+    else:
+        idxodd=i+1
+        odd+=1
+if even>1:
+    print(idxodd)
+else:
+    print(idxeven)
