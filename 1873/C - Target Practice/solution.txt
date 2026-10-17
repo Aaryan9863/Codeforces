@@ -1,0 +1,9 @@
+t=int(input())
+for _ in range(t):
+    ans=0
+    for r in range(10):
+        row=input().strip()
+        for c in range(10):
+            if row[c]=='X':
+                ans+=min(r,9-r,c,9-c)+1
+    print(ans)
