@@ -1,0 +1,18 @@
+t=int(input())
+for _ in range(t):
+    n,k=map(int,input().split())
+    s=input()
+    m=2*n
+    r,b=0,0
+    for i in range(m):
+        if s[i]=='1':
+            next_idx=(i+1)%m
+            if s[next_idx]=='0':
+                final_pos=next_idx+1
+            else:
+                final_pos=i+1
+            if final_pos%2==0:
+                r+=1
+            else:
+                b+=1
+    print(r,b)
