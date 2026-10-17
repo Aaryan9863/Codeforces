@@ -1,0 +1,18 @@
+t=int(input())
+for _ in range(t):
+    s,target=input().split()
+    target_counts={}
+    for i in target:
+        if i in target_counts:
+            target_counts[i]+=1
+        else:
+            target_counts[i]=1
+    collected=""
+    for i in range(len(s)-1,-1,-1):
+        if s[i] in target_counts and target_counts[s[i]]>0:
+            collected=s[i]+collected
+            target_counts[s[i]]-=1
+    if collected==target:
+        print("YES")
+    else:
+        print("NO")
