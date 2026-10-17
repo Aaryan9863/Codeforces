@@ -1,0 +1,11 @@
+t=int(input())
+for _ in range(t):
+    x,y,z=map(int,input().split())
+    while x+y<z or y+z<x or z+x<y:
+        if x+y<z:
+            z=x+y
+        if y+z<x:
+            x=y+z
+        if z+x<y:
+            y=z+x
+    print(max(x,y,z)-min(x,y,z))
