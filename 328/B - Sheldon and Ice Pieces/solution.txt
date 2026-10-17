@@ -1,0 +1,6 @@
+t=input().strip().replace('9','6').replace('5','2')
+s=input().strip().replace('9','6').replace('5','2')
+ans=float('inf')
+for c in t:
+    ans=min(ans,s.count(c)//t.count(c))
+print(ans)
