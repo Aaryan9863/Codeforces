@@ -1,0 +1,22 @@
+t=int(input())
+for i in range(t):
+    n=int(input())
+    a=list(map(int,input().split()))
+    freq={}
+    max_freq=0
+    for j in a:
+        if j in freq:
+            freq[j]+=1
+        else:
+            freq[j]=1
+        if freq[j]>max_freq:
+            max_freq=freq[j]
+    res=[[] for j in range(max_freq)]
+    for j in freq:
+        for i in range(freq[j]):
+            res[i].append(j)
+    ans=[]
+    for j in res:
+        j.sort(reverse=True)
+        ans.extend(j)
+    print(*(ans))
