@@ -1,0 +1,16 @@
+t=int(input())
+for _ in range(t):
+    n,k=map(int,input().split())
+    arr=list(map(int,input().split()))
+    ans=[]
+    new_arr=[]
+    for i in range(n):
+        if arr[i]%k==0:
+            ans.append(i+1)
+        else:
+            new_arr.append((arr[i]%k,i+1))
+    new_arr.sort(key=lambda x:(-x[0],x[1]))
+    for i in new_arr:
+        ans.append(i[1])
+    print(*ans)
+        
