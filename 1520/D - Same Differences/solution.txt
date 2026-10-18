@@ -1,0 +1,12 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    arr=list(map(int,input().split()))
+    d={}
+    ans=0
+    for i in range(n):
+        d[arr[i]-i]=d.get(arr[i]-i,0)+1
+    for i in d:
+        if d[i]>1:
+            ans+=d[i]*(d[i]-1)//2
+    print(ans)
