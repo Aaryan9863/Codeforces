@@ -1,0 +1,28 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    arr=list(map(int,input().split()))
+    b=[]
+    l=[]
+    for i in arr:
+        if not b or b[-1]!=i:
+            b.append(i)
+            l.append(1)
+        else:
+            l[-1]+=1
+            
+    k=len(b)
+    ans=k
+    for i in range(k-1):
+        if l[i]>=2 and l[i+1]>=2:
+            ans=k+2
+            break
+    if ans==k:
+        for i in range(k):
+            if l[i]>=2:
+                can_left=(i>0) and (i<2 or b[i-2]!=b[i])
+                can_right=(i<k-1) and (i+2>=k or b[i+2]!=b[i])
+                if can_left or can_right:
+                    ans=k+1
+                    break
+    print(ans)
