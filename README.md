@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 149 | 20 |
+| 150 | 20 |
 
 ---
 
@@ -15,10 +15,10 @@
 - [Uncategorized](#uncategorized) (2)
 - [binary search](#binary-search) (3)
 - [bitmasks](#bitmasks) (6)
-- [brute force](#brute-force) (33)
+- [brute force](#brute-force) (34)
 - [combinatorics](#combinatorics) (4)
 - [constructive algorithms](#constructive-algorithms) (23)
-- [data structures](#data-structures) (6)
+- [data structures](#data-structures) (7)
 - [dfs and similar](#dfs-and-similar) (2)
 - [dp](#dp) (12)
 - [dsu](#dsu) (1)
@@ -31,7 +31,7 @@
 - [number theory](#number-theory) (18)
 - [sortings](#sortings) (17)
 - [strings](#strings) (19)
-- [two pointers](#two-pointers) (5)
+- [two pointers](#two-pointers) (6)
 
 ---
 
@@ -93,6 +93,7 @@
 | 2200B | [Deletion Sort](https://codeforces.com/contest/2200/problem/B) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2200/B%20-%20Deletion%20Sort/solution.py) |
 | 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.py) |
 | 2250A | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2250/A%20-%20Threshold%20Movement/solution.py) |
+| 2253B | [Hypercarp and the Control Panel](https://codeforces.com/contest/2253/problem/B) | 1100 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2253/B%20-%20Hypercarp%20and%20the%20Control%20Panel/solution.txt) |
 | 2257A | [Creating Abbreviations](https://codeforces.com/contest/2257/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2257/A%20-%20Creating%20Abbreviations/solution.txt) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.txt) |
 | 2266E | [Prime Destruction](https://codeforces.com/contest/2266/problem/E) | 1400 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/E%20-%20Prime%20Destruction/solution.txt) |
@@ -145,6 +146,7 @@
 | 1807D | [Odd Queries](https://codeforces.com/contest/1807/problem/D) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1807/D%20-%20Odd%20Queries/solution.txt) |
 | 1927D | [Find the Different Ones!](https://codeforces.com/contest/1927/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1927/D%20-%20Find%20the%20Different%20Ones!/solution.cpp) |
 | 2252A | [Boss Fight](https://codeforces.com/contest/2252/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2252/A%20-%20Boss%20Fight/solution.txt) |
+| 2253B | [Hypercarp and the Control Panel](https://codeforces.com/contest/2253/problem/B) | 1100 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2253/B%20-%20Hypercarp%20and%20the%20Control%20Panel/solution.txt) |
 | 2275B | [Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2275/B%20-%20Did%20Not%20Go%20to%20Print/solution.txt) |
 
 ### dfs and similar
@@ -458,6 +460,7 @@
 |---|---------|------------|----------|
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.cpp) |
 | 1927D | [Find the Different Ones!](https://codeforces.com/contest/1927/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1927/D%20-%20Find%20the%20Different%20Ones!/solution.cpp) |
+| 2253B | [Hypercarp and the Control Panel](https://codeforces.com/contest/2253/problem/B) | 1100 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2253/B%20-%20Hypercarp%20and%20the%20Control%20Panel/solution.txt) |
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2254/B%20-%20Evanescent/solution.py) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.txt) |
 | 2267D | [Backrooms Hill](https://codeforces.com/contest/2267/problem/D) | 1400 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/D%20-%20Backrooms%20Hill/solution.txt) |
