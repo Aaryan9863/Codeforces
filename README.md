@@ -6,25 +6,25 @@
 
 | Total Problems | Topics |
 |---|---|
-| 152 | 20 |
+| 153 | 20 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (2)
-- [binary search](#binary-search) (4)
-- [bitmasks](#bitmasks) (6)
+- [binary search](#binary-search) (5)
+- [bitmasks](#bitmasks) (7)
 - [brute force](#brute-force) (34)
 - [combinatorics](#combinatorics) (4)
 - [constructive algorithms](#constructive-algorithms) (23)
-- [data structures](#data-structures) (7)
+- [data structures](#data-structures) (8)
 - [dfs and similar](#dfs-and-similar) (2)
 - [dp](#dp) (12)
 - [dsu](#dsu) (1)
 - [games](#games) (5)
 - [geometry](#geometry) (2)
-- [greedy](#greedy) (57)
+- [greedy](#greedy) (58)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (49)
 - [math](#math) (66)
@@ -48,6 +48,7 @@
 |---|---------|------------|----------|
 | 96B | [Lucky Numbers (easy)](https://codeforces.com/contest/96/problem/B) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/96/B%20-%20Lucky%20Numbers%20(easy)/solution.cpp) |
 | 492B | [Vanya and Lanterns](https://codeforces.com/contest/492/problem/B) | 1200 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/492/B%20-%20Vanya%20and%20Lanterns/solution.txt) |
+| 1498B | [Box Fitting](https://codeforces.com/contest/1498/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1498/B%20-%20Box%20Fitting/solution.txt) |
 | 1794C | [Scoring Subsequences](https://codeforces.com/contest/1794/problem/C) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1794/C%20-%20Scoring%20Subsequences/solution.txt) |
 | 1927D | [Find the Different Ones!](https://codeforces.com/contest/1927/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1927/D%20-%20Find%20the%20Different%20Ones!/solution.cpp) |
 
@@ -56,6 +57,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 96B | [Lucky Numbers (easy)](https://codeforces.com/contest/96/problem/B) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/96/B%20-%20Lucky%20Numbers%20(easy)/solution.cpp) |
+| 1498B | [Box Fitting](https://codeforces.com/contest/1498/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1498/B%20-%20Box%20Fitting/solution.txt) |
 | 1514B | [AND 0, Sum Big](https://codeforces.com/contest/1514/problem/B) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1514/B%20-%20AND%200%2C%20Sum%20Big/solution.txt) |
 | 1559A | [Mocha and Math](https://codeforces.com/contest/1559/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1559/A%20-%20Mocha%20and%20Math/solution.txt) |
 | 1805A | [We Need the Zero](https://codeforces.com/contest/1805/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1805/A%20-%20We%20Need%20the%20Zero/solution.cpp) |
@@ -143,6 +145,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1380A | [Three Indices](https://codeforces.com/contest/1380/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1380/A%20-%20Three%20Indices/solution.txt) |
+| 1498B | [Box Fitting](https://codeforces.com/contest/1498/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1498/B%20-%20Box%20Fitting/solution.txt) |
 | 1520D | [Same Differences](https://codeforces.com/contest/1520/problem/D) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1520/D%20-%20Same%20Differences/solution.txt) |
 | 1807D | [Odd Queries](https://codeforces.com/contest/1807/problem/D) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1807/D%20-%20Odd%20Queries/solution.txt) |
 | 1927D | [Find the Different Ones!](https://codeforces.com/contest/1927/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1927/D%20-%20Find%20the%20Different%20Ones!/solution.cpp) |
@@ -207,6 +210,7 @@
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.cpp) |
 | 665C | [Simple Strings](https://codeforces.com/contest/665/problem/C) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/665/C%20-%20Simple%20Strings/solution.cpp) |
 | 1440B | [Sum of Medians](https://codeforces.com/contest/1440/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1440/B%20-%20Sum%20of%20Medians/solution.txt) |
+| 1498B | [Box Fitting](https://codeforces.com/contest/1498/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1498/B%20-%20Box%20Fitting/solution.txt) |
 | 1543A | [Exciting Bets](https://codeforces.com/contest/1543/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1543/A%20-%20Exciting%20Bets/solution.txt) |
 | 1593B | [Make it Divisible by 25](https://codeforces.com/contest/1593/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1593/B%20-%20Make%20it%20Divisible%20by%2025/solution.txt) |
 | 1665B | [Array Cloning Technique](https://codeforces.com/contest/1665/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1665/B%20-%20Array%20Cloning%20Technique/solution.txt) |
