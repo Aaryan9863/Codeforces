@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 153 | 20 |
+| 154 | 20 |
 
 ---
 
@@ -18,7 +18,7 @@
 - [brute force](#brute-force) (34)
 - [combinatorics](#combinatorics) (4)
 - [constructive algorithms](#constructive-algorithms) (23)
-- [data structures](#data-structures) (8)
+- [data structures](#data-structures) (9)
 - [dfs and similar](#dfs-and-similar) (2)
 - [dp](#dp) (12)
 - [dsu](#dsu) (1)
@@ -26,8 +26,8 @@
 - [geometry](#geometry) (2)
 - [greedy](#greedy) (58)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (49)
-- [math](#math) (66)
+- [implementation](#implementation) (50)
+- [math](#math) (67)
 - [number theory](#number-theory) (18)
 - [sortings](#sortings) (17)
 - [strings](#strings) (19)
@@ -144,6 +144,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 808B | [Average Sleep Time](https://codeforces.com/contest/808/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/808/B%20-%20Average%20Sleep%20Time/solution.txt) |
 | 1380A | [Three Indices](https://codeforces.com/contest/1380/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1380/A%20-%20Three%20Indices/solution.txt) |
 | 1498B | [Box Fitting](https://codeforces.com/contest/1498/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1498/B%20-%20Box%20Fitting/solution.txt) |
 | 1520D | [Same Differences](https://codeforces.com/contest/1520/problem/D) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1520/D%20-%20Same%20Differences/solution.txt) |
@@ -293,6 +294,7 @@
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.cpp) |
 | 573A | [Bear and Poker](https://codeforces.com/contest/573/problem/A) | 1300 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/573/A%20-%20Bear%20and%20Poker/solution.txt) |
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.py) |
+| 808B | [Average Sleep Time](https://codeforces.com/contest/808/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/808/B%20-%20Average%20Sleep%20Time/solution.txt) |
 | 977A | [Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/977/A%20-%20Wrong%20Subtraction/solution.py) |
 | 1030A | [In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1030/A%20-%20In%20Search%20of%20an%20Easy%20Problem/solution.py) |
 | 1541B | [Pleasant Pairs](https://codeforces.com/contest/1541/problem/B) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1541/B%20-%20Pleasant%20Pairs/solution.txt) |
@@ -333,6 +335,7 @@
 | 492B | [Vanya and Lanterns](https://codeforces.com/contest/492/problem/B) | 1200 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/492/B%20-%20Vanya%20and%20Lanterns/solution.txt) |
 | 573A | [Bear and Poker](https://codeforces.com/contest/573/problem/A) | 1300 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/573/A%20-%20Bear%20and%20Poker/solution.txt) |
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/617/A%20-%20Elephant/solution.py) |
+| 808B | [Average Sleep Time](https://codeforces.com/contest/808/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/808/B%20-%20Average%20Sleep%20Time/solution.txt) |
 | 1374B | [Multiply by 2, divide by 6](https://codeforces.com/contest/1374/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1374/B%20-%20Multiply%20by%202%2C%20divide%20by%206/solution.txt) |
 | 1440B | [Sum of Medians](https://codeforces.com/contest/1440/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1440/B%20-%20Sum%20of%20Medians/solution.txt) |
 | 1475A | [Odd Divisor](https://codeforces.com/contest/1475/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1475/A%20-%20Odd%20Divisor/solution.txt) |
