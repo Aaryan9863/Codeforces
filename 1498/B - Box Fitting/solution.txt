@@ -1,0 +1,23 @@
+t=int(input())
+for _ in range(t):
+    n,w=map(int,input().split())
+    arr=list(map(int,input().split()))
+    counts={}
+    for val in arr:
+        if val in counts:
+            counts[val]+=1
+        else:
+            counts[val]=1
+    ans=0
+    left=n
+    while left>0:
+        ans+=1
+        space=w  
+        for i in range(25,-1,-1):
+            box=1<<i
+            if box in counts and counts[box]>0 and space>=box:
+                take=min(counts[box],space//box)
+                counts[box]-=take
+                space-=take*box
+                left-=take
+    print(ans)
