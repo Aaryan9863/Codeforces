@@ -1,0 +1,11 @@
+t=int(input())
+for _ in range(t):
+    n,x,m=map(int,input().split())
+    a=x
+    b=x
+    for _ in range(m):
+        l,r=map(int,input().split())
+        if max(a,l)<=min(b,r):
+            a=min(a,l)
+            b=max(b,r)
+    print(b-a+1)
