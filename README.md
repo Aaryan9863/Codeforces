@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 155 | 20 |
+| 156 | 20 |
 
 ---
 
@@ -22,13 +22,13 @@
 - [dfs and similar](#dfs-and-similar) (2)
 - [dp](#dp) (12)
 - [dsu](#dsu) (1)
-- [games](#games) (5)
+- [games](#games) (6)
 - [geometry](#geometry) (2)
 - [greedy](#greedy) (58)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (50)
-- [math](#math) (68)
-- [number theory](#number-theory) (18)
+- [math](#math) (69)
+- [number theory](#number-theory) (19)
 - [sortings](#sortings) (17)
 - [strings](#strings) (19)
 - [two pointers](#two-pointers) (8)
@@ -188,6 +188,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1370C | [Number Game](https://codeforces.com/contest/1370/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1370/C%20-%20Number%20Game/solution.txt) |
 | 1373B | [01 Game](https://codeforces.com/contest/1373/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1373/B%20-%2001%20Game/solution.txt) |
 | 1858A | [Buttons](https://codeforces.com/contest/1858/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1858/A%20-%20Buttons/solution.cpp) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.cpp) |
@@ -337,6 +338,7 @@
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/617/A%20-%20Elephant/solution.py) |
 | 808B | [Average Sleep Time](https://codeforces.com/contest/808/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/808/B%20-%20Average%20Sleep%20Time/solution.txt) |
 | 1366B | [Shuffle](https://codeforces.com/contest/1366/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1366/B%20-%20Shuffle/solution.txt) |
+| 1370C | [Number Game](https://codeforces.com/contest/1370/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1370/C%20-%20Number%20Game/solution.txt) |
 | 1374B | [Multiply by 2, divide by 6](https://codeforces.com/contest/1374/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1374/B%20-%20Multiply%20by%202%2C%20divide%20by%206/solution.txt) |
 | 1440B | [Sum of Medians](https://codeforces.com/contest/1440/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1440/B%20-%20Sum%20of%20Medians/solution.txt) |
 | 1475A | [Odd Divisor](https://codeforces.com/contest/1475/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1475/A%20-%20Odd%20Divisor/solution.txt) |
@@ -404,6 +406,7 @@
 |---|---------|------------|----------|
 | 414A | [Mashmokh and Numbers](https://codeforces.com/contest/414/problem/A) | 1500 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/414/A%20-%20Mashmokh%20and%20Numbers/solution.txt) |
 | 573A | [Bear and Poker](https://codeforces.com/contest/573/problem/A) | 1300 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/573/A%20-%20Bear%20and%20Poker/solution.txt) |
+| 1370C | [Number Game](https://codeforces.com/contest/1370/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1370/C%20-%20Number%20Game/solution.txt) |
 | 1475A | [Odd Divisor](https://codeforces.com/contest/1475/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1475/A%20-%20Odd%20Divisor/solution.txt) |
 | 1541B | [Pleasant Pairs](https://codeforces.com/contest/1541/problem/B) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1541/B%20-%20Pleasant%20Pairs/solution.txt) |
 | 1543A | [Exciting Bets](https://codeforces.com/contest/1543/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1543/A%20-%20Exciting%20Bets/solution.txt) |
