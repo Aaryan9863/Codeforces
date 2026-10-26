@@ -1,0 +1,16 @@
+t=int(input())
+for _ in range(t):
+    n,m=map(int,input().split())
+    mat=[]
+    for _ in range(n):
+        mat.append(list(map(int,input().split())))
+    d=[[] for _ in range(m)]
+    for i in range(n):
+        for j in range(m):
+            d[j].append(mat[i][j])       
+    ans=0
+    for j in range(m):
+        d[j].sort()
+        for i in range(n):
+            ans+=d[j][i]*(2*i-n+1)
+    print(ans)
