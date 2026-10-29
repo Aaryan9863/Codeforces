@@ -1,0 +1,15 @@
+t = int(input())
+for _ in range(t):
+    n,m=map(int, input().split())
+    arr=[]
+    for i in range(n):
+        arr+=list(map(int,input().split()))
+    neg=0
+    for i in arr:
+        if i<0:
+            neg+=1
+    arr=[abs(x) for x in arr]
+    if neg%2!=0:
+        print(sum(arr)-2*min(arr))
+    else:
+        print(sum(arr))
