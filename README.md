@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 159 | 20 |
+| 160 | 20 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (2)
+- [Uncategorized](#uncategorized) (3)
 - [binary search](#binary-search) (6)
 - [bitmasks](#bitmasks) (7)
 - [brute force](#brute-force) (34)
@@ -39,6 +39,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1077C | [Good Array](https://codeforces.com/contest/1077/problem/C) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1077/C%20-%20Good%20Array/solution.txt) |
 | 2256C | [Hot Potatoes at the Fairy Warehouse](https://codeforces.com/contest/2256/problem/C) | Unrated | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2256/C%20-%20Hot%20Potatoes%20at%20the%20Fairy%20Warehouse/solution.txt) |
 | 2269C | [K Is Important](https://codeforces.com/contest/2269/problem/C) | Unrated | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2269/C%20-%20K%20Is%20Important/solution.txt) |
 
