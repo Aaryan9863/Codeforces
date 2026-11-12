@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 161 | 20 |
+| 162 | 20 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (3)
-- [binary search](#binary-search) (7)
+- [binary search](#binary-search) (8)
 - [bitmasks](#bitmasks) (7)
 - [brute force](#brute-force) (34)
 - [combinatorics](#combinatorics) (4)
@@ -27,7 +27,7 @@
 - [greedy](#greedy) (60)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (51)
-- [math](#math) (71)
+- [math](#math) (72)
 - [number theory](#number-theory) (19)
 - [sortings](#sortings) (18)
 - [strings](#strings) (19)
@@ -50,6 +50,7 @@
 | 96B | [Lucky Numbers (easy)](https://codeforces.com/contest/96/problem/B) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/96/B%20-%20Lucky%20Numbers%20(easy)/solution.cpp) |
 | 492B | [Vanya and Lanterns](https://codeforces.com/contest/492/problem/B) | 1200 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/492/B%20-%20Vanya%20and%20Lanterns/solution.txt) |
 | 706B | [Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/706/B%20-%20Interesting%20drink/solution.txt) |
+| 1352C | [K-th Not Divisible by n](https://codeforces.com/contest/1352/problem/C) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1352/C%20-%20K-th%20Not%20Divisible%20by%20n/solution.txt) |
 | 1498B | [Box Fitting](https://codeforces.com/contest/1498/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1498/B%20-%20Box%20Fitting/solution.txt) |
 | 1669F | [Eating Candies](https://codeforces.com/contest/1669/problem/F) | 1100 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1669/F%20-%20Eating%20Candies/solution.txt) |
 | 1794C | [Scoring Subsequences](https://codeforces.com/contest/1794/problem/C) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1794/C%20-%20Scoring%20Subsequences/solution.txt) |
@@ -345,6 +346,7 @@
 | 573A | [Bear and Poker](https://codeforces.com/contest/573/problem/A) | 1300 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/573/A%20-%20Bear%20and%20Poker/solution.txt) |
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/617/A%20-%20Elephant/solution.py) |
 | 808B | [Average Sleep Time](https://codeforces.com/contest/808/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/808/B%20-%20Average%20Sleep%20Time/solution.txt) |
+| 1352C | [K-th Not Divisible by n](https://codeforces.com/contest/1352/problem/C) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1352/C%20-%20K-th%20Not%20Divisible%20by%20n/solution.txt) |
 | 1366B | [Shuffle](https://codeforces.com/contest/1366/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1366/B%20-%20Shuffle/solution.txt) |
 | 1370C | [Number Game](https://codeforces.com/contest/1370/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1370/C%20-%20Number%20Game/solution.txt) |
 | 1374B | [Multiply by 2, divide by 6](https://codeforces.com/contest/1374/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1374/B%20-%20Multiply%20by%202%2C%20divide%20by%206/solution.txt) |
