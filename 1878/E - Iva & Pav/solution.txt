@@ -1,0 +1,31 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    arr=list(map(int,input().split()))
+    pre_bits=[[0]*30 for _ in range(n+1)]
+    for i in range(n):
+        for b in range(30):
+            pre_bits[i+1][b]=pre_bits[i][b]+((arr[i]>>b)&1)
+    q=int(input())
+    for _ in range(q):
+        l,k=map(int,input().split())
+        l-=1
+        if arr[l]<k:
+            print(-1,end=" ")
+            continue
+        hi,lo=n-1,l
+        ans=-1
+        while lo<=hi:
+            mid=(lo+hi)//2
+            cur_and=0
+            length=mid-l+1
+            for b in range(30):
+                if pre_bits[mid+1][b]-pre_bits[l][b]==length:
+                    cur_and|=(1<<b)
+            if cur_and>=k:
+                ans=mid+1
+                lo=mid+1
+            else:
+                hi=mid-1
+        print(ans,end=" ")
+    print()
