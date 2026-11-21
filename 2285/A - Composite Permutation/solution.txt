@@ -1,0 +1,19 @@
+def is_prime(num):
+    if num <= 1:
+        return False
+    for i in range(2, int(num**0.5) + 1):
+        if num % i == 0:
+            return False
+    return True
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    if n<=3:
+        print(-1)
+        continue
+    elif is_prime(n):
+        ans=[n-1,n]+[i for i in range(n-2,2,-1)]+[1, 2]
+        print(*ans)
+    else:
+        ans=[i for i in range(n,0,-1)]
+        print(*ans)
