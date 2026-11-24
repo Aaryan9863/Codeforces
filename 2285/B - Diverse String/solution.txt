@@ -1,0 +1,9 @@
+t=int(input())
+for _ in range(t):
+    n,k=map(int,input().split())
+    s=input()
+    c1=s.count('1')
+    c0=n-c1
+    mx=min(n,max(c0,c1)+k)
+    mn=n-mx
+    print(1+mx*(mx+1)//2+mn*(mn+1)//2)
