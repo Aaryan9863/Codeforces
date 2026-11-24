@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 166 | 20 |
+| 167 | 20 |
 
 ---
 
@@ -16,9 +16,9 @@
 - [binary search](#binary-search) (9)
 - [bitmasks](#bitmasks) (8)
 - [brute force](#brute-force) (34)
-- [combinatorics](#combinatorics) (5)
+- [combinatorics](#combinatorics) (6)
 - [constructive algorithms](#constructive-algorithms) (24)
-- [data structures](#data-structures) (11)
+- [data structures](#data-structures) (12)
 - [dfs and similar](#dfs-and-similar) (2)
 - [dp](#dp) (13)
 - [dsu](#dsu) (1)
@@ -27,11 +27,11 @@
 - [greedy](#greedy) (62)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (52)
-- [math](#math) (74)
+- [math](#math) (75)
 - [number theory](#number-theory) (19)
-- [sortings](#sortings) (18)
+- [sortings](#sortings) (19)
 - [strings](#strings) (21)
-- [two pointers](#two-pointers) (9)
+- [two pointers](#two-pointers) (10)
 
 ---
 
@@ -118,6 +118,7 @@
 | 1855B | [Longest Divisors Interval](https://codeforces.com/contest/1855/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1855/B%20-%20Longest%20Divisors%20Interval/solution.txt) |
 | 1931D | [Divisible Pairs](https://codeforces.com/contest/1931/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1931/D%20-%20Divisible%20Pairs/solution.cpp) |
 | 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/B%20-%20Diverse%20String/solution.txt) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.txt) |
 
 ### constructive algorithms
 
@@ -163,6 +164,7 @@
 | 2252A | [Boss Fight](https://codeforces.com/contest/2252/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2252/A%20-%20Boss%20Fight/solution.txt) |
 | 2253B | [Hypercarp and the Control Panel](https://codeforces.com/contest/2253/problem/B) | 1100 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2253/B%20-%20Hypercarp%20and%20the%20Control%20Panel/solution.txt) |
 | 2275B | [Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2275/B%20-%20Did%20Not%20Go%20to%20Print/solution.txt) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.txt) |
 
 ### dfs and similar
 
@@ -421,6 +423,7 @@
 | 2276C | [Subarrays](https://codeforces.com/contest/2276/problem/C) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2276/C%20-%20Subarrays/solution.txt) |
 | 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.txt) |
 | 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/B%20-%20Diverse%20String/solution.txt) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.txt) |
 
 ### number theory
 
@@ -468,6 +471,7 @@
 | 2256A | [Three Numbers on the Blackboard](https://codeforces.com/contest/2256/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2256/A%20-%20Three%20Numbers%20on%20the%20Blackboard/solution.txt) |
 | 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.txt) |
 | 2267D | [Backrooms Hill](https://codeforces.com/contest/2267/problem/D) | 1400 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/D%20-%20Backrooms%20Hill/solution.txt) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.txt) |
 
 ### strings
 
@@ -508,6 +512,7 @@
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2254/B%20-%20Evanescent/solution.py) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.txt) |
 | 2267D | [Backrooms Hill](https://codeforces.com/contest/2267/problem/D) | 1400 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/D%20-%20Backrooms%20Hill/solution.txt) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.txt) |
 
 ---
 
