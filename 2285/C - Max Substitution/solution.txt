@@ -1,0 +1,11 @@
+MOD=10**9 +7
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    a=sorted(map(int,input().split()),reverse=True)
+    ans=1
+    for i in range(n):
+        if i+1<n and a[i]==a[i+1]:
+            break
+        ans=(ans+pow(a[i]-1,i+1,MOD))%MOD
+    print(ans)
