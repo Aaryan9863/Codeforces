@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 165 | 20 |
+| 166 | 20 |
 
 ---
 
@@ -16,7 +16,7 @@
 - [binary search](#binary-search) (9)
 - [bitmasks](#bitmasks) (8)
 - [brute force](#brute-force) (34)
-- [combinatorics](#combinatorics) (4)
+- [combinatorics](#combinatorics) (5)
 - [constructive algorithms](#constructive-algorithms) (24)
 - [data structures](#data-structures) (11)
 - [dfs and similar](#dfs-and-similar) (2)
@@ -27,10 +27,10 @@
 - [greedy](#greedy) (62)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (52)
-- [math](#math) (73)
+- [math](#math) (74)
 - [number theory](#number-theory) (19)
 - [sortings](#sortings) (18)
-- [strings](#strings) (20)
+- [strings](#strings) (21)
 - [two pointers](#two-pointers) (9)
 
 ---
@@ -117,6 +117,7 @@
 | 1582B | [Luntik and Subsequences](https://codeforces.com/contest/1582/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1582/B%20-%20Luntik%20and%20Subsequences/solution.txt) |
 | 1855B | [Longest Divisors Interval](https://codeforces.com/contest/1855/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1855/B%20-%20Longest%20Divisors%20Interval/solution.txt) |
 | 1931D | [Divisible Pairs](https://codeforces.com/contest/1931/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1931/D%20-%20Divisible%20Pairs/solution.cpp) |
+| 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/B%20-%20Diverse%20String/solution.txt) |
 
 ### constructive algorithms
 
@@ -419,6 +420,7 @@
 | 2276A | [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2276/A%20-%20Perfect%20Sandwiches/solution.cpp) |
 | 2276C | [Subarrays](https://codeforces.com/contest/2276/problem/C) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2276/C%20-%20Subarrays/solution.txt) |
 | 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.txt) |
+| 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/B%20-%20Diverse%20String/solution.txt) |
 
 ### number theory
 
@@ -491,6 +493,7 @@
 | 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | 1000 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.txt) |
 | 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | 800 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.txt) |
 | 2276B | [Replace and Compress](https://codeforces.com/contest/2276/problem/B) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2276/B%20-%20Replace%20and%20Compress/solution.txt) |
+| 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | Unrated | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2285/B%20-%20Diverse%20String/solution.txt) |
 
 ### two pointers
 
