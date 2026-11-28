@@ -1,0 +1,14 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    a=list(map(int,input().split()))
+    even_sum=sum(a[0::2])
+    odd_sum=sum(a[1::2])
+    ans=[1]*n
+    if even_sum>=odd_sum:
+        start=0
+    else:
+        start=1
+    for i in range(start,n,2):
+        ans[i]=a[i]
+    print(*ans)
