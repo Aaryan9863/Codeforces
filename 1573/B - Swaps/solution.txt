@@ -1,0 +1,13 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    a=list(map(int,input().split()))
+    b=list(map(int,input().split()))
+    pos=[0]*(2*n+1)
+    for i in range(n):
+        pos[a[i]]=pos[b[i]]=i
+    ans=min_a=n
+    for x in range(1,2*n,2):
+        min_a=min(min_a,pos[x])
+        ans=min(ans,min_a+pos[x+1])
+    print(ans)
