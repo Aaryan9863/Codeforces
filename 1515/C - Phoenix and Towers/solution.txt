@@ -1,0 +1,14 @@
+import heapq
+t=int(input())
+for _ in range(t):
+    n,m,x=map(int,input().split())
+    h=list(map(int,input().split()))
+    towers=[(0,i) for i in range(1,m+1)]
+    heapq.heapify(towers)
+    ans=[]
+    for i in h:
+        curr_h,idx=heapq.heappop(towers)
+        ans.append(idx)
+        heapq.heappush(towers,(curr_h+i,idx))
+    print("YES")
+    print(*ans)
