@@ -1,0 +1,32 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    a=list(map(int,input().split()))
+    cnt=[0]*(n+2)
+    for x in a:
+        cnt[x]+=1
+    mex=0
+    while cnt[mex]>0:
+        mex+=1
+    b=[]
+    i=0
+    while i<n:
+        if mex==0:
+            b.append(0)
+            cnt[a[i]]-=1
+            i+=1
+        else:
+            seen=set()
+            next_mex=mex
+            while len(seen)<mex:
+                x=a[i]
+                if x<mex:
+                    seen.add(x)
+                cnt[x]-=1
+                if cnt[x]==0 and x<next_mex:
+                    next_mex=x
+                i+=1
+            b.append(mex)
+            mex=next_mex
+    print(len(b))
+    print(*b)
