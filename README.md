@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 173 | 20 |
+| 174 | 20 |
 
 ---
 
@@ -17,16 +17,16 @@
 - [bitmasks](#bitmasks) (9)
 - [brute force](#brute-force) (35)
 - [combinatorics](#combinatorics) (6)
-- [constructive algorithms](#constructive-algorithms) (26)
-- [data structures](#data-structures) (14)
+- [constructive algorithms](#constructive-algorithms) (27)
+- [data structures](#data-structures) (15)
 - [dfs and similar](#dfs-and-similar) (2)
 - [dp](#dp) (13)
 - [dsu](#dsu) (1)
 - [games](#games) (6)
 - [geometry](#geometry) (2)
-- [greedy](#greedy) (65)
+- [greedy](#greedy) (66)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (53)
+- [implementation](#implementation) (54)
 - [math](#math) (76)
 - [number theory](#number-theory) (20)
 - [sortings](#sortings) (20)
@@ -129,6 +129,7 @@
 |---|---------|------------|----------|
 | 300A | [Array](https://codeforces.com/contest/300/problem/A) | 1100 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/300/A%20-%20Array/solution.txt) |
 | 414A | [Mashmokh and Numbers](https://codeforces.com/contest/414/problem/A) | 1500 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/414/A%20-%20Mashmokh%20and%20Numbers/solution.txt) |
+| 1365C | [Rotation Matching](https://codeforces.com/contest/1365/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1365/C%20-%20Rotation%20Matching/solution.txt) |
 | 1463B | [Find The Array](https://codeforces.com/contest/1463/problem/B) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1463/B%20-%20Find%20The%20Array/solution.txt) |
 | 1515C | [Phoenix and Towers](https://codeforces.com/contest/1515/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1515/C%20-%20Phoenix%20and%20Towers/solution.txt) |
 | 1559A | [Mocha and Math](https://codeforces.com/contest/1559/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1559/A%20-%20Mocha%20and%20Math/solution.txt) |
@@ -160,6 +161,7 @@
 |---|---------|------------|----------|
 | 808B | [Average Sleep Time](https://codeforces.com/contest/808/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/808/B%20-%20Average%20Sleep%20Time/solution.txt) |
 | 1364A | [XXXXX](https://codeforces.com/contest/1364/problem/A) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1364/A%20-%20XXXXX/solution.txt) |
+| 1365C | [Rotation Matching](https://codeforces.com/contest/1365/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1365/C%20-%20Rotation%20Matching/solution.txt) |
 | 1380A | [Three Indices](https://codeforces.com/contest/1380/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1380/A%20-%20Three%20Indices/solution.txt) |
 | 1498B | [Box Fitting](https://codeforces.com/contest/1498/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1498/B%20-%20Box%20Fitting/solution.txt) |
 | 1515C | [Phoenix and Towers](https://codeforces.com/contest/1515/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1515/C%20-%20Phoenix%20and%20Towers/solution.txt) |
@@ -232,6 +234,7 @@
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.cpp) |
 | 665C | [Simple Strings](https://codeforces.com/contest/665/problem/C) | 1300 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/665/C%20-%20Simple%20Strings/solution.cpp) |
 | 1181B | [Split a Number](https://codeforces.com/contest/1181/problem/B) | 1500 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1181/B%20-%20Split%20a%20Number/solution.txt) |
+| 1365C | [Rotation Matching](https://codeforces.com/contest/1365/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1365/C%20-%20Rotation%20Matching/solution.txt) |
 | 1440B | [Sum of Medians](https://codeforces.com/contest/1440/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1440/B%20-%20Sum%20of%20Medians/solution.txt) |
 | 1447B | [Numbers Box](https://codeforces.com/contest/1447/problem/B) | 1000 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1447/B%20-%20Numbers%20Box/solution.txt) |
 | 1463B | [Find The Array](https://codeforces.com/contest/1463/problem/B) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1463/B%20-%20Find%20The%20Array/solution.txt) |
@@ -328,6 +331,7 @@
 | 977A | [Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/977/A%20-%20Wrong%20Subtraction/solution.py) |
 | 1030A | [In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1030/A%20-%20In%20Search%20of%20an%20Easy%20Problem/solution.py) |
 | 1181B | [Split a Number](https://codeforces.com/contest/1181/problem/B) | 1500 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1181/B%20-%20Split%20a%20Number/solution.txt) |
+| 1365C | [Rotation Matching](https://codeforces.com/contest/1365/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1365/C%20-%20Rotation%20Matching/solution.txt) |
 | 1541B | [Pleasant Pairs](https://codeforces.com/contest/1541/problem/B) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1541/B%20-%20Pleasant%20Pairs/solution.txt) |
 | 1624B | [Make AP](https://codeforces.com/contest/1624/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1624/B%20-%20Make%20AP/solution.txt) |
 | 1675B | [Make It Increasing](https://codeforces.com/contest/1675/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1675/B%20-%20Make%20It%20Increasing/solution.txt) |
