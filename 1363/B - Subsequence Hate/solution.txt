@@ -1,0 +1,26 @@
+t=int(input())
+for _ in range(t):
+    s=input()
+    a=[]
+    size=len(s)
+    ele="2"
+    for i in range(size):
+        if s[i]!=ele:
+            a.append(i)
+            ele=s[i]
+    sizea=len(a)
+    if sizea<=2:
+        print(0)
+        continue
+    a.append(size)
+    tot_even=sum(a[i+1]-a[i] for i in range(0,sizea,2))
+    tot_odd=size-tot_even
+    ans=min(tot_even,tot_odd)
+    pref_even,pref_odd=0,0
+    for i in range(sizea):
+        if i%2==0:
+            pref_even+=a[i+1]-a[i]
+        else:
+            pref_odd+=a[i+1]-a[i]
+        ans=min(ans,pref_odd+(tot_even-pref_even),pref_even+(tot_odd-pref_odd))
+    print(ans)
