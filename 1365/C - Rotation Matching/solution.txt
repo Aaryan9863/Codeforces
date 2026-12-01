@@ -1,0 +1,14 @@
+t=int(input())
+a=list(map(int,input().split()))
+b=list(map(int,input().split()))
+hm={}
+for i in range(t):
+    hm[a[i]]=hm.get(a[i],0)+i
+    hm[b[i]]=hm.get(b[i],0)-i
+res={}
+ans=0
+for i in hm.values():
+    shift=i%t
+    res[shift]=res.get(shift,0)+1
+    ans=max(ans,res[shift])
+print(ans)
