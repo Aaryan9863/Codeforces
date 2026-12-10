@@ -1,0 +1,7 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    a=list(map(int,input().split()))
+    s,max_a=sum(a),max(a)
+    k=max(max_a,(s+(n-1)-1)//(n-1))
+    print(k*(n-1)-s)
