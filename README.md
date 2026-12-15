@@ -6,30 +6,30 @@
 
 | Total Problems | Topics |
 |---|---|
-| 175 | 20 |
+| 177 | 20 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (4)
-- [binary search](#binary-search) (9)
+- [binary search](#binary-search) (10)
 - [bitmasks](#bitmasks) (9)
 - [brute force](#brute-force) (35)
 - [combinatorics](#combinatorics) (6)
-- [constructive algorithms](#constructive-algorithms) (27)
+- [constructive algorithms](#constructive-algorithms) (28)
 - [data structures](#data-structures) (15)
 - [dfs and similar](#dfs-and-similar) (2)
 - [dp](#dp) (13)
 - [dsu](#dsu) (1)
 - [games](#games) (6)
 - [geometry](#geometry) (2)
-- [greedy](#greedy) (66)
+- [greedy](#greedy) (67)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (55)
-- [math](#math) (76)
+- [math](#math) (77)
 - [number theory](#number-theory) (20)
-- [sortings](#sortings) (20)
+- [sortings](#sortings) (21)
 - [strings](#strings) (22)
 - [two pointers](#two-pointers) (11)
 
@@ -52,6 +52,7 @@
 | 492B | [Vanya and Lanterns](https://codeforces.com/contest/492/problem/B) | 1200 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/492/B%20-%20Vanya%20and%20Lanterns/solution.txt) |
 | 706B | [Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/706/B%20-%20Interesting%20drink/solution.txt) |
 | 1352C | [K-th Not Divisible by n](https://codeforces.com/contest/1352/problem/C) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1352/C%20-%20K-th%20Not%20Divisible%20by%20n/solution.txt) |
+| 1452B | [Toy Blocks](https://codeforces.com/contest/1452/problem/B) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1452/B%20-%20Toy%20Blocks/solution.txt) |
 | 1498B | [Box Fitting](https://codeforces.com/contest/1498/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1498/B%20-%20Box%20Fitting/solution.txt) |
 | 1669F | [Eating Candies](https://codeforces.com/contest/1669/problem/F) | 1100 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1669/F%20-%20Eating%20Candies/solution.txt) |
 | 1794C | [Scoring Subsequences](https://codeforces.com/contest/1794/problem/C) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1794/C%20-%20Scoring%20Subsequences/solution.txt) |
@@ -146,6 +147,7 @@
 | 1890A | [Doremy's Paint 3](https://codeforces.com/contest/1890/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1890/A%20-%20Doremy's%20Paint%203/solution.cpp) |
 | 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.cpp) |
 | 1909B | [Make Almost Equal With Mod](https://codeforces.com/contest/1909/problem/B) | 1200 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1909/B%20-%20Make%20Almost%20Equal%20With%20Mod/solution.txt) |
+| 1968E | [Cells Arrangement](https://codeforces.com/contest/1968/problem/E) | 1600 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1968/E%20-%20Cells%20Arrangement/solution.txt) |
 | 2191A | [Array Coloring](https://codeforces.com/contest/2191/problem/A) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2191/A%20-%20Array%20Coloring/solution.py) |
 | 2218C | [The 67th Permutation Problem](https://codeforces.com/contest/2218/problem/C) | 800 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2218/C%20-%20The%2067th%20Permutation%20Problem/solution.py) |
 | 2241B | [Good times Good times](https://codeforces.com/contest/2241/problem/B) | 1100 | [Python 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/2241/B%20-%20Good%20times%20Good%20times/solution.py) |
@@ -237,6 +239,7 @@
 | 1365C | [Rotation Matching](https://codeforces.com/contest/1365/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1365/C%20-%20Rotation%20Matching/solution.txt) |
 | 1440B | [Sum of Medians](https://codeforces.com/contest/1440/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1440/B%20-%20Sum%20of%20Medians/solution.txt) |
 | 1447B | [Numbers Box](https://codeforces.com/contest/1447/problem/B) | 1000 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1447/B%20-%20Numbers%20Box/solution.txt) |
+| 1452B | [Toy Blocks](https://codeforces.com/contest/1452/problem/B) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1452/B%20-%20Toy%20Blocks/solution.txt) |
 | 1463B | [Find The Array](https://codeforces.com/contest/1463/problem/B) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1463/B%20-%20Find%20The%20Array/solution.txt) |
 | 1498B | [Box Fitting](https://codeforces.com/contest/1498/problem/B) | 1300 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1498/B%20-%20Box%20Fitting/solution.txt) |
 | 1515C | [Phoenix and Towers](https://codeforces.com/contest/1515/problem/C) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1515/C%20-%20Phoenix%20and%20Towers/solution.txt) |
@@ -378,6 +381,7 @@
 | 1374B | [Multiply by 2, divide by 6](https://codeforces.com/contest/1374/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1374/B%20-%20Multiply%20by%202%2C%20divide%20by%206/solution.txt) |
 | 1440B | [Sum of Medians](https://codeforces.com/contest/1440/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1440/B%20-%20Sum%20of%20Medians/solution.txt) |
 | 1447B | [Numbers Box](https://codeforces.com/contest/1447/problem/B) | 1000 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1447/B%20-%20Numbers%20Box/solution.txt) |
+| 1452B | [Toy Blocks](https://codeforces.com/contest/1452/problem/B) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1452/B%20-%20Toy%20Blocks/solution.txt) |
 | 1475A | [Odd Divisor](https://codeforces.com/contest/1475/problem/A) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1475/A%20-%20Odd%20Divisor/solution.txt) |
 | 1514B | [AND 0, Sum Big](https://codeforces.com/contest/1514/problem/B) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1514/B%20-%20AND%200%2C%20Sum%20Big/solution.txt) |
 | 1520D | [Same Differences](https://codeforces.com/contest/1520/problem/D) | 1200 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1520/D%20-%20Same%20Differences/solution.txt) |
@@ -473,6 +477,7 @@
 |---|---------|------------|----------|
 | 492B | [Vanya and Lanterns](https://codeforces.com/contest/492/problem/B) | 1200 | [PyPy 3](https://github.com/Aaryan9863/Codeforces/blob/HEAD/492/B%20-%20Vanya%20and%20Lanterns/solution.txt) |
 | 507A | [Amr and Music](https://codeforces.com/contest/507/problem/A) | 1000 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/507/A%20-%20Amr%20and%20Music/solution.cpp) |
+| 1452B | [Toy Blocks](https://codeforces.com/contest/1452/problem/B) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1452/B%20-%20Toy%20Blocks/solution.txt) |
 | 1573B | [Swaps](https://codeforces.com/contest/1573/problem/B) | 1400 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1573/B%20-%20Swaps/solution.txt) |
 | 1665B | [Array Cloning Technique](https://codeforces.com/contest/1665/problem/B) | 900 | [PyPy 3-64](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1665/B%20-%20Array%20Cloning%20Technique/solution.txt) |
 | 1783A | [Make it Beautiful](https://codeforces.com/contest/1783/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/Aaryan9863/Codeforces/blob/HEAD/1783/A%20-%20Make%20it%20Beautiful/solution.cpp) |
