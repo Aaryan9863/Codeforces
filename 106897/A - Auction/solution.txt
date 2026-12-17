@@ -1,0 +1,13 @@
+t=int(input())
+for _ in range(t):
+    s=input()
+    r=s.count("R")
+    p=s.count("P")
+    sc=s.count("S")
+    n=len(s)
+    if r>=p and r>=sc:
+        print("P"*n)
+    elif p>=r and p>=sc:
+        print("S"*n)
+    else:
+        print("R"*n)
